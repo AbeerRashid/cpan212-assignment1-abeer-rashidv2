@@ -1,6 +1,6 @@
 # City Weather API
 
-This is a Express 5 service build with node.js 24 that looks up current weather conditions plus a 3 day forecast for citiyes using Open-Mateo. It handles single-city queries, compares 2 to 5 cities at the same time with partial results, maps upstream errors/timeouts cleanly, and caches valid lookups in memory with usage stats.
+This is a Express 5 service build with node.js 24 that looks up current weather conditions plus a 3 day forecast for citiyes using Open-Mateo. It handles single-city queries, compares 2 to 5 cities at the same time with partial results, maps upstream errors/timeouts cleanly, and caches valid lookups in memory with usage stats
 
 ## Run it
 
@@ -77,16 +77,21 @@ curl -i "http://localhost:4000/api/unknown"
 ## Data source
 
 TODO (you): credit Open-Meteo with a link to https://open-meteo.com/.
+Abeer - Completed
+Weather and geocoding data is provided by [Open-Meteo](https://open-meteo.com/).
 
 ## AI use
 
 TODO (you): each AI tool you used and what for, or "No AI tools used."
+Abeer - Completed
+
+I used Gemini to understand concepts like `Promise.allSettled`, `AbortSignal.timeout`, and TTL caching
+It also helped me talk through how the files connect and find or understand errors while testing
+I wrote my own code and did not copy AI solutions instead of doing the work myself
+Majority of it was to breakdown concepts to analogies and help with debugging
 
 
-
-
-
-### Curl Results
+## Curl Results
 abeer@LAPTOP-OCPN6QOI MINGW64 ~/OneDrive - Humber Polytechnic/CPAN/Fall 2026/CPAN 212/cpan212-fall-2026/assignments/cpan212-assignment1-abeer-rashidv2 (main)
 $ curl -i http://localhost:4000/api/weather?city=Toronto
 curl -i http://localhost:4000/api/weather?city=toronto
