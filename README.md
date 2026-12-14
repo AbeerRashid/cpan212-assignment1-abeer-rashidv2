@@ -5,6 +5,7 @@ This is a Express 5 service build with node.js 24 that looks up current weather 
 ## Run it
 
 TODO (you): the commands to install and start it, including copying `.env.example` to `.env`.
+Abeer - Completed
 
 ## Environment variables
 
