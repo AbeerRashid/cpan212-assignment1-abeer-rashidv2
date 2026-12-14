@@ -12,6 +12,14 @@ Abeer - Completed
 TODO (you): a table with every variable from `.env.example`, its default, and what it controls.
 Abeer - Completed
 
+| Variable | Default | Controls |
+| --- | --- | --- |
+| `PORT` | `4000` | The port the server listens on |
+| `GEOCODING_URL` | `https://geocoding-api.open-meteo.com/v1` | Base URL of the geocoding API |
+| `FORECAST_URL` | `https://api.open-meteo.com/v1` | Base URL of the forecast API |
+| `UPSTREAM_TIMEOUT_MS` | `5000` | How long to wait for each Open-Meteo request (in milliseconds) |
+| `CACHE_TTL_SECONDS` | `600` | How long a cached answer stays valid (in seconds) |
+
 ## Endpoints
 
 TODO (you): each endpoint with an example request and a short description of the response.
