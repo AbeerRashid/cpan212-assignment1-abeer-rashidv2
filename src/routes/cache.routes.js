@@ -1,8 +1,9 @@
-import { Router } from 'express';
+import { Router } from 'express'; // Express router
+import { getCacheStats } from '../lib/weather.js'; // Cache stats helper
 
 export const cacheRouter = Router();
 
 // TODO (you): respond with { data: <the cache statistics> }.
 cacheRouter.get('/cache/stats', (req, res) => {
-  res.status(501).json({ error: { message: 'Not written yet: GET /api/cache/stats' } });
+  res.json({ data: getCacheStats() }); // Send cache stats JSON
 });
