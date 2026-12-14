@@ -42,6 +42,37 @@ code it should get on a freshly started server. On Windows, run these in Git Bas
 # Weather for a city: 200
 curl -i "http://localhost:4000/api/weather?city=Toronto"
 ```
+Abeer - Completed
+
+# 1. Weather for a city: 200
+curl -i "http://localhost:4000/api/weather?city=Toronto"
+
+# 2. Same city again (cached): 200
+curl -i "http://localhost:4000/api/weather?city=toronto"
+
+# 3. Weather without a city: 400
+curl -i "http://localhost:4000/api/weather"
+
+# 4. Weather for a city that doesn't exist: 404
+curl -i "http://localhost:4000/api/weather?city=Qwertyville"
+
+# 5. Compare three cities: 200
+curl -i "http://localhost:4000/api/compare?cities=Toronto,Vancouver,Halifax"
+
+# 6. Compare with one city that doesn't exist: 200
+curl -i "http://localhost:4000/api/compare?cities=Vancouver,Halifax,Qwertyville"
+
+# 7. Compare too many cities: 400
+curl -i "http://localhost:4000/api/compare?cities=Toronto,Vancouver,Halifax,Montreal,Ottawa,Calgary"
+
+# 8. Compare with a repeated city: 400
+curl -i "http://localhost:4000/api/compare?cities=Toronto,Halifax,toronto"
+
+# 9. Cache stats: 200
+curl -i "http://localhost:4000/api/cache/stats"
+
+# 10. Unknown route: 404
+curl -i "http://localhost:4000/api/unknown"
 
 ## Data source
 
