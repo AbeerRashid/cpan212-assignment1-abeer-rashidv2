@@ -1,6 +1,6 @@
 # City Weather API
 
-TODO (you): one or two sentences on what this service does.
+This is a Express 5 service build with node.js 24 that looks up current weather conditions plus a 3 day forecast for citiyes using Open-Mateo. It handles single-city queries, compares 2 to 5 cities at the same time with partial results, maps upstream errors/timeouts cleanly, and caches valid lookups in memory with usage stats.
 
 ## Run it
 
