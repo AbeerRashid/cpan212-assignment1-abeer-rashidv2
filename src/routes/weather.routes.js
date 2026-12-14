@@ -1,6 +1,6 @@
 import { Router } from 'express'; // Express router
 import { getCityWeather } from '../lib/weather.js'; // Weather lookup + cache
-import { parseCities, parseCity } from './weather-query.js'; // Query validators
+import { parseCities, parseCity } from '../validators/weather-query.js'; // Query validators
 
 const ATTRIBUTION = 'Weather data by Open-Meteo.com (https://open-meteo.com/)'; // Required attribution
 

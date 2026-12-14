@@ -10,6 +10,7 @@ Abeer - Completed
 ## Environment variables
 
 TODO (you): a table with every variable from `.env.example`, its default, and what it controls.
+Abeer - Completed
 
 ## Endpoints
 
