@@ -21,8 +21,17 @@ Abeer - Completed
 | `CACHE_TTL_SECONDS` | `600` | How long a cached answer stays valid (in seconds) |
 
 ## Endpoints
-
 TODO (you): each endpoint with an example request and a short description of the response.
+Abeer - Completed
+
+GET /api/weather?city=Toronto =
+Validates city (2–60 trimmed characters), geocodes the city, fetches current weather and a 3-day daily forecast, and returns { data, attribution }.
+
+GET /api/compare?cities=Toronto,Vancouver,Halifax =
+Validates 2–5 unique comma-separated cities, runs all lookups concurrently with Promise.allSettled, and returns { data: { cities, summary }, attribution } with per-city results plus succeeded, failed, warmest, and coldest.
+
+GET /api/cache/stats =
+Returns { data: { entries, hits, misses, ttlSeconds } } for active (non-expired) cache entries and lookup counts.
 
 ## Testing
 
